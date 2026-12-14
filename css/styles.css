@@ -1244,10 +1244,6 @@ p {
   border-bottom: 1px solid var(--gold-dim);
 }
 
-.faq__ja {
-  margin-top: 3.2rem;
-}
-
 .enquiry {
   position: fixed;
   inset: 0;
