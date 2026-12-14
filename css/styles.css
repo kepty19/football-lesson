@@ -505,6 +505,10 @@ p {
   font-size: 1.05rem;
 }
 
+.section__lede + .section__lede {
+  margin-top: 0.9rem;
+}
+
 .dilemma__grid {
   display: grid;
   gap: 1px;
@@ -1230,6 +1234,18 @@ p {
   color: var(--gold);
   font-size: 0.72rem;
   margin-bottom: 0.25rem;
+}
+
+.section__lede a,
+.closing a,
+.footer a,
+.faq__item a {
+  color: var(--gold);
+  border-bottom: 1px solid var(--gold-dim);
+}
+
+.faq__ja {
+  margin-top: 3.2rem;
 }
 
 .enquiry {
