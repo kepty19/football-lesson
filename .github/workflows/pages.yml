@@ -9,26 +9,51 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
+# Finish the deploy that is already running. Cancelling it was leaving the
+# public site on the previous version.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+  # Deploy looks up the artifact as soon as it starts. In the same job as the
+  # upload, that lookup often still sees nothing, and a re-run then finds two
+  # artifacts and fails again. A later job sees the upload after it has finished.
   deploy:
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
+      - name: Wait until the site artifact is listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            count=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '[.artifacts[] | select(.name=="github-pages" and .expired==false)] | length')
+            echo "visible site artifacts: ${count}"
+            if [ "${count}" = "1" ]; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "The site artifact was not visible in time." >&2
+          exit 1
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
