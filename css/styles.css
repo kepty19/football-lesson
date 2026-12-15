@@ -179,9 +179,11 @@ p {
 }
 
 .preloader__mark {
-  font-family: var(--display);
-  letter-spacing: 0.42em;
-  font-size: 0.82rem;
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-size: 1.45rem;
+  text-transform: none;
   color: var(--gold);
   margin: 0;
 }
@@ -1241,12 +1243,14 @@ p {
   gap: 1.8rem;
 }
 
-.place__name {
-  font-family: var(--display);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+.place__name,
+.kepty-name {
+  font-family: var(--sans);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--gold);
-  font-size: 0.72rem;
+  font-size: 0.95rem;
 }
 
 .place address {
