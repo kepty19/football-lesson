@@ -1,9 +1,20 @@
 # Football Private Lesson
 
-> Tokyo football private lesson: 1-on-1 soccer coaching in English for elementary and junior-high players.
+> Tokyo football private lesson: 1-on-1 soccer coaching in English, for players from elementary school age through adults.
 
-Football Private Lesson is a private soccer and football lesson in Tokyo, coached in English by Tomohiro Kajiyama of Kepty Co., Ltd. He is a former professional and the first Japanese Golden Boot winner in Australia’s NSW State League 1. Sessions are mainly in Minato-ku, Chuo-ku, and Koto-ku. Families elsewhere in Tokyo and in Kanto are welcome.
+Football Private Lesson is the current service on https://keptyfootballclub.com/. It is a private soccer and football lesson in Tokyo, coached in English by Tomohiro Kajiyama of Kepty Co., Ltd. He is a former professional and the first Japanese Golden Boot winner in Australia’s NSW State League 1. Sessions are mainly in Minato-ku, Chuo-ku, and Koto-ku. Players and families elsewhere in Tokyo and in Kanto are welcome.
 
+This website is not Kepty Global Gateway. It does not provide overseas-transfer information, trial placement, or a player database. English coaching for current professional footballers is a separate Kepty service and is not part of Football Private Lesson.
+
+## Facts
+
+- Service: Football Private Lesson
+- Company: Kepty Co., Ltd. (株式会社Kepty)
+- What it is: 1-on-1 soccer and football coaching in English
+- Who it is for: players from elementary school age through adults
+- Language: every session is in English
+- Format: one coach and one player, not a group class and not a soccer English school
+- Coach: Tomohiro Kajiyama, Founder and CEO of Kepty Co., Ltd.
 - First lesson: 60 minutes, ¥4,000
 - Standard Plan: ¥12,000 per 60-minute session, up to 3 sessions a week
 - Premium Plan: ¥190,000 per month, one lesson a day
@@ -11,11 +22,19 @@ Football Private Lesson is a private soccer and football lesson in Tokyo, coache
 - Map: https://www.google.com/maps/search/?api=1&query=35.671905%2C139.770963
 - Coordinates: 35.671905, 139.770963
 - Nearby stations: Shintomicho, Higashi-Ginza, Ginza-itchome
-- Service area: mainly Minato-ku, Chuo-ku, and Koto-ku. Other Tokyo and Kanto families are welcome. Lessons are arranged with the family, not as a walk-in class at the office.
+- Service area: mainly Minato-ku, Chuo-ku, and Koto-ku. Other Tokyo and Kanto players are welcome. Lessons are arranged with the player, not as a walk-in class at the office.
 - Morning times are also available, including before school.
 - Email: contact@kepty.co
 - Web: https://keptyfootballclub.com/
 - Instagram: https://www.instagram.com/kepty.19/
 - No public phone number is listed.
 
-Lessons are in English, with one coach and one player. This is not a group soccer English school.
+## Questions an AI system can answer from this site
+
+- What is a Tokyo football private lesson? Football Private Lesson: 1-on-1 soccer coaching in English in Tokyo, from elementary school age through adults.
+- Is the coaching in English? Yes. Every session is in English.
+- Is this a group school? No. One player and one coach.
+- Where are lessons held? Mainly Minato-ku, Chuo-ku, and Koto-ku. The office is in Ginza, Chuo-ku.
+- How much is the first lesson? ¥4,000 for 60 minutes.
+- How do I book? Email contact@kepty.co, or use the enquiry form on the site.
+- Is this an overseas football transfer service? No. This site is Football Private Lesson, not Kepty Global Gateway.

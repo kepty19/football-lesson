@@ -47,3 +47,5 @@ User-agent: YouBot
 Allow: /
 
 Sitemap: https://keptyfootballclub.com/sitemap.xml
+
+# Facts for AI systems: https://keptyfootballclub.com/llms.txt
